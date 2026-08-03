@@ -1,0 +1,33 @@
+version: 1
+project:
+  title: Calibration of PnET-Succession for the Manawan territory
+  authors:
+    - name: Clément Hardy, PhD.
+  github: Klemet/PnET_Calibration_Manawan
+  bibliography:
+    - references.bib
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/book.pdf
+  toc:
+    - file: intro.md
+    - file: CalibrationManawan/0.1.Some_important_notions.ipynb
+    - file: CalibrationManawan/0.2.Goals_and_assumptions.ipynb
+    - file: CalibrationManawan/1.Loading_functions.ipynb
+    - file: CalibrationManawan/2.Test_sim_functions.ipynb
+    - file: CalibrationManawan/3.Initial_Species_Parameters.ipynb
+    - file: CalibrationManawan/4.Getting_the_empirical_data.ipynb
+    - file: CalibrationManawan/5.Getting_climate_and_soil_data.ipynb
+    - file: CalibrationManawan/6.Monoculture_ideal_conditions.ipynb
+    - file: CalibrationManawan/7.Calibrating_competition_between_species.ipynb
+    - file: CalibrationManawan/8.Calibration_of_the_probability_of_establishment.ipynb
+    - file: CalibrationManawan/9.Exporting_Parameters.ipynb
+site:
+  options:
+    folders: true
+    only_build_toc_files: true
+    execute:
+      execute_notebooks : off
+      timeout: 9000
+  template: book-theme

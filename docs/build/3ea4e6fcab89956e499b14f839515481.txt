@@ -1,0 +1,402 @@
+################################################################################
+CALIBRATING THE LAI OF PICE.GLA
+################################################################################
+
+======================================================================
+  OUTER ITERATION 1/3
+======================================================================
+=== Stage 1: Coarse LAI adjustment via FracFol ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  FracFol=0.0400 -> Max LAI=2.348
+  FracFol=0.1100 -> Max LAI=5.598
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 1: FracFol=0.07500, Max LAI=3.7370
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 2: FracFol=0.09250, Max LAI=4.6298
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 3: FracFol=0.08375, Max LAI=4.1690
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 4: FracFol=0.08812, Max LAI=4.3965
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 5: FracFol=0.09031, Max LAI=4.5128
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 6: FracFol=0.09141, Max LAI=4.5712
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 7: FracFol=0.09195, Max LAI=4.6005
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 8: FracFol=0.09168, Max LAI=4.5858
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 9: FracFol=0.09154, Max LAI=4.5785
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 10: FracFol=0.09147, Max LAI=4.5748
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 11: FracFol=0.09151, Max LAI=4.5767
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 12: FracFol=0.09149, Max LAI=4.5758
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 13: FracFol=0.09148, Max LAI=4.5753
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 14: FracFol=0.09148, Max LAI=4.5751
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 15: FracFol=0.09148, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 16: FracFol=0.09148, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 17: FracFol=0.09148, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 1 result: FracFol=0.09148, Max LAI=4.5750
+=== Stage 2: Fine LAI tuning via SLWmax ===
+  LAI already in target range after Stage 1. Skipping SLWmax adjustment.
+  Stage 2 result: SLWmax=239.17300, Max LAI=4.5750
+=== Stage 3: LAI stability correction via FrActWd ===
+  Initial LAI stability: min=2.9149, max=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  FrActWd=0.0001 -> LAI stability: min=1.6345, max=1.7895
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 1: FrActWd=0.00004, LAI stability: min=2.6167, max=3.0078
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 2: FrActWd=0.00003, LAI stability: min=2.6637, max=4.3601
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 3: FrActWd=0.00002, LAI stability: min=5.3148, max=5.4517
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 4: FrActWd=0.00002, LAI stability: min=6.1191, max=6.1741
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 5: FrActWd=0.00002, LAI stability: min=6.5174, max=6.5976
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 6: FrActWd=0.00002, LAI stability: min=6.7258, max=6.8186
+  No fully in-target candidate found. Using lowest tested value: FrActWd=0.00002
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 3 result: FrActWd=0.00002, Max LAI=7.0310, LAI stability: min=6.9296, max=7.0310
+=== Stage 4: Biomass peak recalibration via TOWood/TORoot ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Current: TOWood=0.010500, TORoot=0.016336, Peak=30153.0 g/m² (target: 20124.2)
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   1 | dir=+1 | TOWood=0.012134  TORoot=0.017970 | Peak=29560.0  Error=+46.89%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   2 | dir=+1 | TOWood=0.013767  TORoot=0.019603 | Peak=29003.0  Error=+44.12%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   3 | dir=+1 | TOWood=0.015401  TORoot=0.021237 | Peak=28458.0  Error=+41.41%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   4 | dir=+1 | TOWood=0.017034  TORoot=0.022870 | Peak=27936.0  Error=+38.82%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   5 | dir=+1 | TOWood=0.018668  TORoot=0.024504 | Peak=27435.0  Error=+36.33%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   6 | dir=+1 | TOWood=0.020302  TORoot=0.026138 | Peak=26925.0  Error=+33.79%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   7 | dir=+1 | TOWood=0.021935  TORoot=0.027771 | Peak=26411.0  Error=+31.24%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   8 | dir=+1 | TOWood=0.023569  TORoot=0.029405 | Peak=25904.0  Error=+28.72%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   9 | dir=+1 | TOWood=0.025202  TORoot=0.031038 | Peak=25396.0  Error=+26.20%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  10 | dir=+1 | TOWood=0.026836  TORoot=0.032672 | Peak=24933.0  Error=+23.90%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  11 | dir=+1 | TOWood=0.028470  TORoot=0.034306 | Peak=24433.0  Error=+21.41%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  12 | dir=+1 | TOWood=0.030103  TORoot=0.035164 | Peak=23987.0  Error=+19.19%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  13 | dir=+1 | TOWood=0.031737  TORoot=0.035164 | Peak=23633.0  Error=+17.44%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  14 | dir=+1 | TOWood=0.033370  TORoot=0.035164 | Peak=23272.0  Error=+15.64%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  15 | dir=+1 | TOWood=0.035004  TORoot=0.035164 | Peak=22914.0  Error=+13.86%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  16 | dir=+1 | TOWood=0.036638  TORoot=0.035164 | Peak=22563.0  Error=+12.12%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  17 | dir=+1 | TOWood=0.038271  TORoot=0.035164 | Peak=22217.0  Error=+10.40%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  18 | dir=+1 | TOWood=0.039905  TORoot=0.035164 | Peak=21873.0  Error=+8.69%  Step=0.001634
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter  19 | dir=+1 | TOWood=0.040210  TORoot=0.035164 | Peak=21811.0  Error=+8.38%  Step=0.001634
+  Iter 20: TOWood/TORoot at bounds (TOWood=0.040210, TORoot=0.035164) — cannot move further. Switching to FolN adjustment.
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 4 result: TOWood=0.040210, TORoot=0.035164, Peak=21811.0 g/m²
+=== Stage 5: FolN fallback for peak calibration ===
+  Current: FolN=1.7000, Peak=21811.0 g/m² (target: 20124.2)
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   1 | dir=-1 | FolN=1.5300 | Peak=19036.0  Error=-5.41%  Step=0.170000
+         → Direction changed. Halving step to 0.085000
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   2 | dir=+1 | FolN=1.6150 | Peak=20457.0  Error=+1.65%  Step=0.085000
+         → Direction changed. Halving step to 0.042500
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   3 | dir=-1 | FolN=1.5725 | Peak=19756.0  Error=-1.83%  Step=0.042500
+         → Direction changed. Halving step to 0.021250
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   4 | dir=+1 | FolN=1.5938 | Peak=20109.0  Error=-0.08%  Step=0.021250
+  FolN converged at iteration 4. FolN=1.5938
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 5 result: FolN=1.5938, Peak=20109.0 g/m²
+
+  LAI out of bounds after biomass recalibration (Max LAI=6.4619). Will re-calibrate LAI.
+
+======================================================================
+  OUTER ITERATION 2/3
+======================================================================
+=== Stage 1: Coarse LAI adjustment via FracFol ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  FracFol=0.0400 -> Max LAI=2.373
+  FracFol=0.1100 -> Max LAI=7.780
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 1: FracFol=0.07500, Max LAI=5.1418
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 2: FracFol=0.05750, Max LAI=3.4633
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 3: FracFol=0.06625, Max LAI=4.2048
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 4: FracFol=0.07062, Max LAI=4.6808
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 5: FracFol=0.06844, Max LAI=4.4290
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 6: FracFol=0.06953, Max LAI=4.5547
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 7: FracFol=0.07008, Max LAI=4.6168
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 8: FracFol=0.06980, Max LAI=4.5856
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 9: FracFol=0.06967, Max LAI=4.5699
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 10: FracFol=0.06974, Max LAI=4.5774
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 11: FracFol=0.06970, Max LAI=4.5738
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 12: FracFol=0.06972, Max LAI=4.5756
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 13: FracFol=0.06971, Max LAI=4.5747
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 14: FracFol=0.06971, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 15: FracFol=0.06971, Max LAI=4.5748
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 16: FracFol=0.06971, Max LAI=4.5749
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 17: FracFol=0.06971, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 1 result: FracFol=0.06971, Max LAI=4.5749
+=== Stage 2: Fine LAI tuning via SLWmax ===
+  LAI already in target range after Stage 1. Skipping SLWmax adjustment.
+  Stage 2 result: SLWmax=239.17300, Max LAI=4.5749
+=== Stage 3: LAI stability correction via FrActWd ===
+  Initial LAI stability: min=3.9161, max=4.5749
+  LAI stability already within target range. Skipping FrActWd adjustment.
+  Stage 3 result: FrActWd=0.00002, Max LAI=4.5749, LAI stability: min=3.9161, max=4.5749
+=== Stage 4: Biomass peak recalibration via TOWood/TORoot ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Current: TOWood=0.040210, TORoot=0.035164, Peak=15697.0 g/m² (target: 20124.2)
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   1 | dir=-1 | TOWood=0.036189  TORoot=0.031143 | Peak=18227.0  Error=-9.43%  Step=0.004021
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   2 | dir=-1 | TOWood=0.032168  TORoot=0.027122 | Peak=20373.0  Error=+1.24%  Step=0.004021
+         → Direction changed. Halving step to 0.002010
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   3 | dir=+1 | TOWood=0.034178  TORoot=0.029133 | Peak=19471.0  Error=-3.25%  Step=0.002010
+         → Direction changed. Halving step to 0.001005
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   4 | dir=-1 | TOWood=0.033173  TORoot=0.028127 | Peak=19928.0  Error=-0.97%  Step=0.001005
+  Converged at iteration 4. TOWood=0.033173, TORoot=0.028127
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 4 result: TOWood=0.033173, TORoot=0.028127, Peak=19928.0 g/m²
+
+  LAI out of bounds after biomass recalibration (Max LAI=4.9090). Will re-calibrate LAI.
+
+======================================================================
+  OUTER ITERATION 3/3
+======================================================================
+=== Stage 1: Coarse LAI adjustment via FracFol ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  FracFol=0.0400 -> Max LAI=2.581
+  FracFol=0.1100 -> Max LAI=7.928
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 1: FracFol=0.07500, Max LAI=5.3550
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 2: FracFol=0.05750, Max LAI=3.7262
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 3: FracFol=0.06625, Max LAI=4.5626
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 4: FracFol=0.07062, Max LAI=4.9893
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 5: FracFol=0.06844, Max LAI=4.7855
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 6: FracFol=0.06734, Max LAI=4.6793
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 7: FracFol=0.06680, Max LAI=4.6214
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 8: FracFol=0.06652, Max LAI=4.5916
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 9: FracFol=0.06639, Max LAI=4.5766
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 10: FracFol=0.06632, Max LAI=4.5695
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 11: FracFol=0.06635, Max LAI=4.5730
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 12: FracFol=0.06637, Max LAI=4.5747
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 13: FracFol=0.06638, Max LAI=4.5756
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 14: FracFol=0.06637, Max LAI=4.5752
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 15: FracFol=0.06637, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 16: FracFol=0.06637, Max LAI=4.5751
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter 17: FracFol=0.06637, Max LAI=4.5750
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 1 result: FracFol=0.06637, Max LAI=4.5750
+=== Stage 2: Fine LAI tuning via SLWmax ===
+  LAI already in target range after Stage 1. Skipping SLWmax adjustment.
+  Stage 2 result: SLWmax=239.17300, Max LAI=4.5750
+=== Stage 3: LAI stability correction via FrActWd ===
+  Initial LAI stability: min=3.7141, max=4.5750
+  LAI stability already within target range. Skipping FrActWd adjustment.
+  Stage 3 result: FrActWd=0.00002, Max LAI=4.5750, LAI stability: min=3.7141, max=4.5750
+=== Stage 4: Biomass peak recalibration via TOWood/TORoot ===
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Current: TOWood=0.033173, TORoot=0.028127, Peak=18288.0 g/m² (target: 20124.2)
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   1 | dir=-1 | TOWood=0.029856  TORoot=0.024810 | Peak=20473.0  Error=+1.73%  Step=0.003317
+         → Direction changed. Halving step to 0.001659
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   2 | dir=+1 | TOWood=0.031514  TORoot=0.026469 | Peak=19378.0  Error=-3.71%  Step=0.001659
+         → Direction changed. Halving step to 0.000829
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   3 | dir=-1 | TOWood=0.030685  TORoot=0.025639 | Peak=19910.0  Error=-1.06%  Step=0.000829
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   4 | dir=-1 | TOWood=0.029856  TORoot=0.024810 | Peak=20473.0  Error=+1.73%  Step=0.000829
+         → Direction changed. Halving step to 0.000415
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Iter   5 | dir=+1 | TOWood=0.030270  TORoot=0.025225 | Peak=20146.0  Error=+0.11%  Step=0.000415
+  Converged at iteration 5. TOWood=0.030270, TORoot=0.025225
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!
+  Stage 4 result: TOWood=0.030270, TORoot=0.025225, Peak=20146.0 g/m²
+
+  LAI out of bounds after biomass recalibration (Max LAI=4.6964). Will re-calibrate LAI — but no iterations remain.
+
+[WARNING] Failed to converge after 3 outer iterations: could not simultaneously satisfy LAI target [3.575, 4.575] and peak biomass target 20124.2 g/m². Final Max LAI=4.6964, Final Peak=20146.0 g/m².
+
+=== Calibration Summary ===
+  Species            : PICE.GLA
+  Target LAI range   : [3.575, 4.575]
+  Final Max LAI      : 4.6964
+  Final LAI stability: min=4.0386, max=4.6964
+  Target peak biomass: 20124.2 g/m²
+  Final peak biomass : 20146.0 g/m²
+  FracFol            : 0.06637
+  SLWmax             : 239.17300
+  FrActWd            : 0.00002
+  TOWood             : 0.030270
+  TORoot             : 0.025225
+  FolN               : 1.5938
+  LAI calibration successful : False
+  Peak calibration successful: True
+Launching LANDIS-II simulation with command : /bin/bash -c "cd /tmp/monocultureCalibrationPnET/ && dotnet $LANDIS_CONSOLE scenario.txt"
+The LANDIS-II simulation has finished properly!

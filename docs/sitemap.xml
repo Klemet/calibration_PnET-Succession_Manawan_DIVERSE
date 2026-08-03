@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://localhost:3000</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/some-important-notions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/goals-and-assumptions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/loading-functions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/test-sim-functions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/initial-species-parameters</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/getting-the-empirical-data</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/getting-climate-and-soil-data</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/monoculture-ideal-conditions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/calibrating-competition-between-species</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/calibration-of-the-probability-of-establishment</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/calibrationmanawan/exporting-parameters</loc>
+  </url>
+</urlset>
