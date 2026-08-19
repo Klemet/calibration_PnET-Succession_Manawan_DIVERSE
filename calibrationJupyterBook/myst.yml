@@ -23,6 +23,7 @@ project:
     - file: CalibrationManawan/7.Calibrating_competition_between_species.ipynb
     - file: CalibrationManawan/8.Calibration_of_the_probability_of_establishment.ipynb
     - file: CalibrationManawan/9.Exporting_Parameters.ipynb
+    - file: CalibrationManawan/10.Verification_of_calibration.ipynb
 site:
   options:
     folders: true
