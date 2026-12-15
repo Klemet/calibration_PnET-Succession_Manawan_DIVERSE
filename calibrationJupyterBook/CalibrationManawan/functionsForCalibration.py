@@ -11998,8 +11998,12 @@ def plot_all_cohort_results(output_folder, species_colors):
             cohort_colors[label] = tuple(c * brightness for c in base_rgb)
 
     # Step 6: Prepare data for stackplots
-    # Aggregate aboveground biomass by species and year
-    species_biomass = all_data.groupby(['Year', 'Species'])['AbovegroundBiomass_InSite'].sum().unstack(fill_value=0)
+    # Aggregate aboveground biomass by species and year.
+    # The cohort CSV has one row per MONTH: take the December (end-of-year)
+    # snapshot per cohort first, then sum across cohorts — summing the
+    # monthly rows within a year would multiply this biomass stock by 12.
+    annual = all_data[all_data['Month'] == 12]
+    species_biomass = annual.groupby(['Year', 'Species'])['AbovegroundBiomass_InSite'].sum().unstack(fill_value=0)
     years = species_biomass.index.values
 
     # Prepare data arrays for stackplot
@@ -12012,7 +12016,7 @@ def plot_all_cohort_results(output_folder, species_colors):
     proportion_arrays = [(biomass / total_biomass * 100) for biomass in biomass_arrays]
 
     # Step 7: Create plots
-    variables = ['SiteWood(gDW)', 'Fol(gDW)', 'LAI(m2)', 'SiteLAI(m2)', 'NSC(gC)']
+    variables = ['SiteWood(gDW)', 'Fol(gDW)', 'LAI(m2)']  # the 3 variables plotted in the 3 first axes
     fig, axes = plt.subplots(5, 1, figsize=(12, 16))
 
     # Individual cohort plots
@@ -12038,7 +12042,7 @@ def plot_all_cohort_results(output_folder, species_colors):
                       colors=[species_colors[sp] for sp in species_list],
                       alpha=0.7)
     axes[3].set_xlabel('Year')
-    axes[3].set_ylabel('Aboveground Biomass (gDW)')
+    axes[3].set_ylabel('Aboveground Biomass (g/m²)')
     axes[3].set_title('Total Aboveground Biomass by Species')
     axes[3].set_xlim(min_year, max_year)
     axes[3].grid(True, alpha=0.3)
