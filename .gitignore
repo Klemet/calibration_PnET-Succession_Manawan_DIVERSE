@@ -5,4 +5,5 @@ calibrationJupyterBook/_build/templates
 calibrationJupyterBook/_build/template
 calibrationJupyterBook/CalibrationManawan/ReferencesAndData/NFI_Data
 calibrationJupyterBook/CalibrationManawan/tmp_parallel_runs
-find * -size +100MRAPPORT_AGB_diagnostic_monoculture_calibration.md
+find * -size +100M
+RAPPORT_AGB_diagnostic_monoculture_calibration.md
