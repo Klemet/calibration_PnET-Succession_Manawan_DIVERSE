@@ -9828,7 +9828,8 @@ def run_all_pairs(
     timestep_long: int = 200,
     long_term_mode: str = "snapshot",
     n_workers: int = 1,
-    temp_dir: str = "/tmp/manawan_parallel",
+    temp_dir: str = "/calibrationFolder/calibrationJupyterBook/CalibrationManawan/tmp_parallel_runs",
+    keep_temp: bool = False,
     dictOfInitialCoreSpeciesParameters_path: str = './SpeciesParametersSets/Calibrated_SubSubPhase1.4/initialCoreSpeciesParameters.json',
     dictOfInitialPnETSpeciesParameters_path: str = './SpeciesParametersSets/Calibrated_SubSubPhase1.4/initialPnETSpeciesParameters.json',
     dictOfInitialPnETGenericParameters_path: str = './SpeciesParametersSets/Calibrated_SubSubPhase1.4/InitialGenericParameters.json',
@@ -9869,7 +9870,15 @@ def run_all_pairs(
     temp_dir : str
         Root temporary directory under which per-worker isolated output
         folders are created when n_workers > 1. Created automatically if
-        it does not exist.
+        it does not exist. The default lives in the bind-mounted project
+        folder (/calibrationFolder/... inside the Docker container), so
+        these bulky outputs land on the D: drive and never fill the Docker
+        VM disk on C: (docker/for-win#244: the vhdx never returns space).
+    keep_temp : bool
+        If False (default), each job's isolated output folder is deleted
+        as soon as its results have been read back (compute_Y runs inside
+        the worker), keeping disk usage bounded. If True, the folders are
+        kept after the run, for debugging.
 
     Returns
     -------
@@ -9969,21 +9978,28 @@ def run_all_pairs(
                     long_term_mode,
                     # no second worker_out needed anymore
                 )
-                futures[future] = (sp1, sp2)
+                futures[future] = (sp1, sp2, worker_out)
 
             completed = 0
             total = len(futures)
             for future in as_completed(futures):
-                sp1, sp2 = futures[future]
+                sp1, sp2, worker_out = futures[future]
                 completed += 1
                 try:
                     config, result = future.result()
                     pair_results_map[(sp1, sp2)].results[config] = result
+                    # compute_Y has already run inside the worker and the
+                    # result is in memory: free the job's output folder right
+                    # away (each holds tens of MB; letting them accumulate
+                    # filled the disk during the full 952-run campaign).
+                    if not keep_temp:
+                        shutil.rmtree(worker_out, ignore_errors=True)
                     print(
                         f"[{completed}/{total}] Done: {sp1} vs {sp2} "
                         f"W={config[0]} T={config[1]} GS={config[2]}"
                     )
                 except Exception as exc:
+                    # On failure the job's folder is kept for debugging.
                     print(
                         f"[{completed}/{total}] FAILED: {sp1} vs {sp2} "
                         f"config={futures[future]} → {exc}"

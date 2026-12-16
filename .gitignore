@@ -4,4 +4,5 @@
 calibrationJupyterBook/_build/templates
 calibrationJupyterBook/_build/template
 calibrationJupyterBook/CalibrationManawan/ReferencesAndData/NFI_Data
+calibrationJupyterBook/CalibrationManawan/tmp_parallel_runs
 find * -size +100M
